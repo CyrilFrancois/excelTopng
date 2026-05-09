@@ -1,0 +1,9 @@
+1 - Copier les valeurs de listings dans "Questions" (ou compléter), sachant que ce n'est pas les formules a recopier
+2 - Valider le Template (ou pas le toucher si c'est bon)
+3 - Ensuite lancer Visual Code Studio et appuie sur le triangle/fleche en haut à droite
+
+Site ou faire les cartes:
+https://www.makeplayingcards.com/
+
+Taille : 88 * 63
+2,48 » ×3,46 » (63×88 mm)
